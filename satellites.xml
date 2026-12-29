@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="iso-8859-1"?>
 <satellites>
-    <!-- created by Absolute Edition (Orion v6.0 Enhanced) on 2026-12-28 13:03:00 GMT -->
+    <!-- created by Absolute Edition (Orion v6.0 Enhanced) on 2026-12-29 13:02:56 GMT -->
     <sat name="(130) 45.0W C-band Intelsat 14" flags="1" position="-451">
         <transponder frequency="4078000" symbol_rate="7500000" polarization="1" fec_inner="3" system="1" modulation="2"/>
         <transponder frequency="4192000" symbol_rate="2075000" polarization="0" fec_inner="3" system="0" modulation="1"/>
@@ -608,7 +608,7 @@
         <transponder frequency="12723000" symbol_rate="3750000" polarization="0" fec_inner="3" system="1" modulation="2"/>
         <transponder frequency="12730000" symbol_rate="5000000" polarization="0" fec_inner="7" system="1" modulation="2"/>
         <transponder frequency="12737000" symbol_rate="4800000" polarization="0" fec_inner="3" system="1" modulation="2"/>
-        <transponder frequency="12743000" symbol_rate="2476000" polarization="0" fec_inner="3" system="1" modulation="2"/>
+        <transponder frequency="12743000" symbol_rate="2476000" polarization="0" fec_inner="6" system="1" modulation="2"/>
     </sat>
     <sat name="(141) 3.0E C-band Eutelsat 3B &amp; Rascom QAF 1R" flags="1" position="31">
         <transponder frequency="3633000" symbol_rate="2857000" polarization="3" fec_inner="4" system="1" modulation="1"/>
